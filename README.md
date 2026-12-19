@@ -8,7 +8,7 @@ The page is in English, [Vietnamese](https://voidthrum.github.io/vi/) and [Simpl
 
 - `index.html`, `vi/index.html`, `zh/index.html`: the page in each language
 - `style.css`: the only stylesheet
-- `pholink.png`: the PhoLink icon, also used as the favicon
+- `remoteline.png`: the RemoteLine icon, also used as the favicon
 - `og-en.png`, `og-vi.png`, `og-zh.png`: preview images shown when the page is shared
 
 The page is plain HTML and CSS. It has no JavaScript, cookies or trackers, and loads nothing from other domains. The Content-Security-Policy is `default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'`.
